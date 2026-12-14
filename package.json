@@ -1,0 +1,25 @@
+{
+  "name": "free",
+  "private": true,
+  "type": "module",
+  "description": "收集有免费额度的开发资源，静态可筛选列表",
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "dev": "bun run scripts/dev.ts",
+    "add": "bun run scripts/add.ts",
+    "readme": "bun run scripts/build-readme.ts",
+    "test": "bun test",
+    "lint": "WEB_DIR=../../.. bash scripts/baseline/web/lint-web.sh check",
+    "fix": "WEB_DIR=../../.. bash scripts/baseline/web/lint-web.sh fix",
+    "verify": "bash scripts/verify-all.sh"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/bun": "1.4.5",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0"
+  }
+}

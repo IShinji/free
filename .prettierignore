@@ -1,0 +1,6 @@
+dist
+node_modules
+scripts/baseline
+.baseline-version
+bun.lock
+README.md
