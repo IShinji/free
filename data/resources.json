@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Cloudflare Pages",
+    "url": "https://pages.cloudflare.com",
+    "category": "hosting",
+    "description": {
+      "zh": "静态站点与全栈应用托管，推送即构建，每个 PR 自动生成预览链接",
+      "en": "Static and full-stack hosting with git-push builds and per-PR preview URLs"
+    },
+    "freeType": "forever",
+    "quota": { "zh": "不限带宽，每月 500 次构建", "en": "Unlimited bandwidth, 500 builds/month" },
+    "needCard": false,
+    "added": "2026-12-13",
+    "tags": ["static", "cdn"]
+  },
+  {
+    "name": "Cloudflare Workers",
+    "url": "https://workers.cloudflare.com",
+    "category": "compute",
+    "description": {
+      "zh": "边缘函数，部署在全球节点上",
+      "en": "Serverless functions running at the edge"
+    },
+    "freeType": "forever",
+    "quota": { "zh": "每天 10 万次请求", "en": "100,000 requests/day" },
+    "needCard": false,
+    "added": "2026-12-13",
+    "tags": ["serverless", "edge"]
+  },
+  {
+    "name": "GitHub Pages",
+    "url": "https://pages.github.com",
+    "category": "hosting",
+    "description": {
+      "zh": "从 GitHub 仓库直接发布静态站点，免费版仅支持公开仓库",
+      "en": "Publish static sites straight from a repo; free plan requires a public repo"
+    },
+    "freeType": "forever",
+    "quota": {
+      "zh": "站点 1 GB，带宽软限制约 100 GB/月",
+      "en": "1 GB site size, ~100 GB/month soft bandwidth limit"
+    },
+    "needCard": false,
+    "added": "2026-12-13",
+    "tags": ["static"]
+  },
+  {
+    "name": "Vercel",
+    "url": "https://vercel.com",
+    "category": "hosting",
+    "description": {
+      "zh": "前端与全栈框架托管，Hobby 套餐仅限非商业用途",
+      "en": "Frontend and full-stack hosting; the Hobby plan is for non-commercial use"
+    },
+    "freeType": "forever",
+    "quota": { "zh": "Hobby 套餐免费，有用量上限", "en": "Free Hobby plan with usage limits" },
+    "needCard": false,
+    "added": "2026-12-13",
+    "tags": ["nextjs", "serverless"]
+  },
+  {
+    "name": "Supabase",
+    "url": "https://supabase.com",
+    "category": "database",
+    "description": {
+      "zh": "基于 Postgres 的后端服务，含认证、存储与实时订阅",
+      "en": "Postgres-based backend with auth, storage and realtime"
+    },
+    "freeType": "forever",
+    "quota": {
+      "zh": "500 MB 数据库，免费项目数量有限",
+      "en": "500 MB database, limited number of free projects"
+    },
+    "needCard": false,
+    "added": "2026-12-13",
+    "tags": ["postgres", "baas"]
+  },
+  {
+    "name": "Neon",
+    "url": "https://neon.tech",
+    "category": "database",
+    "description": {
+      "zh": "Serverless Postgres，支持分支与按需休眠",
+      "en": "Serverless Postgres with branching and scale-to-zero"
+    },
+    "freeType": "forever",
+    "quota": {
+      "zh": "免费套餐含少量存储与计算时长",
+      "en": "Free tier with small storage and compute-hour allowances"
+    },
+    "needCard": false,
+    "added": "2026-12-13",
+    "tags": ["postgres", "serverless"]
+  },
+  {
+    "name": "Sentry",
+    "url": "https://sentry.io",
+    "category": "monitoring",
+    "description": {
+      "zh": "错误追踪与性能监控",
+      "en": "Error tracking and performance monitoring"
+    },
+    "freeType": "forever",
+    "quota": {
+      "zh": "开发者套餐每月约 5,000 个错误事件",
+      "en": "Developer plan: ~5,000 error events/month"
+    },
+    "needCard": false,
+    "added": "2026-12-13",
+    "tags": ["errors", "apm"]
+  }
+]
