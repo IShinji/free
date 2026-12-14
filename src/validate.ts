@@ -49,7 +49,9 @@ export function validateResource(r: unknown): string[] {
   }
   checkLocalized(r.description, 'description', errs)
   checkLocalized(r.quota, 'quota', errs)
-  if (typeof r.needCard !== 'boolean') errs.push('needCard 必须是 true / false')
+  if (r.needCard !== undefined && typeof r.needCard !== 'boolean') {
+    errs.push('needCard 必须是 true / false，未知就省略')
+  }
   checkDate(r.added, 'added', errs)
   if (r.verified !== undefined) checkDate(r.verified, 'verified', errs)
   if (

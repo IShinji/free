@@ -19,6 +19,7 @@ interface Strings {
   colVerified: string
   needCard: string
   noCard: string
+  cardUnknown: string
   unverified: string
   count: (n: number, total: number) => string
   empty: string
@@ -37,7 +38,7 @@ export const STRINGS: Record<Lang, Strings> = {
     search: '搜索名称、描述、标签…',
     allCategories: '全部分类',
     allTypes: '全部类型',
-    noCardOnly: '无需绑卡',
+    noCardOnly: '仅显示确认无需绑卡',
     sortBy: '排序',
     sortAdded: '最近添加',
     sortName: '名称',
@@ -50,6 +51,7 @@ export const STRINGS: Record<Lang, Strings> = {
     colVerified: '核实时间',
     needCard: '需要',
     noCard: '不需要',
+    cardUnknown: '未知',
     unverified: '未核实',
     count: (n, total) => `共 ${n} / ${total} 项`,
     empty: '没有符合条件的资源',
@@ -78,7 +80,7 @@ export const STRINGS: Record<Lang, Strings> = {
     search: 'Search name, description, tags…',
     allCategories: 'All categories',
     allTypes: 'All types',
-    noCardOnly: 'No card required',
+    noCardOnly: 'Confirmed no card only',
     sortBy: 'Sort',
     sortAdded: 'Recently added',
     sortName: 'Name',
@@ -91,6 +93,7 @@ export const STRINGS: Record<Lang, Strings> = {
     colVerified: 'Verified',
     needCard: 'Required',
     noCard: 'Not required',
+    cardUnknown: 'Unknown',
     unverified: 'Unverified',
     count: (n, total) => `${n} of ${total}`,
     empty: 'No resources match',

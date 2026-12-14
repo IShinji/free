@@ -27,7 +27,8 @@ export interface Resource {
   description: Localized
   freeType: FreeType
   quota: Localized
-  needCard: boolean
+  /** 是否需要绑卡；官网没写清楚就省略（页面显示「未知」） */
+  needCard?: boolean
   /** 添加日期 YYYY-MM-DD */
   added: string
   /** 最后核实日期 YYYY-MM-DD；没核实过就省略 */

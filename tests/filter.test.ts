@@ -41,8 +41,15 @@ describe('applyFilters', () => {
     expect(names({ category: 'hosting' })).toEqual(['C', 'A'])
     expect(names({ category: 'hosting', freeType: 'credits' })).toEqual(['C'])
   })
-  test('无需绑卡', () => {
+  test('仅确认无需绑卡：needCard 未知的不算', () => {
     expect(names({ noCardOnly: true })).toEqual(['C', 'A'])
+    expect(
+      applyFilters(
+        [{ ...base, needCard: undefined }],
+        { ...DEFAULT_FILTERS, noCardOnly: true },
+        'en',
+      ),
+    ).toEqual([])
   })
   test('关键字不分大小写、多词取交集、能搜到标签与另一语言', () => {
     expect(names({ query: 'POSTGRES' })).toEqual(['B'])

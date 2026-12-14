@@ -108,16 +108,23 @@ function nameCell(r: Resource): HTMLTableCellElement {
   return cell(STRINGS[state.lang].colName, link, desc)
 }
 
+function cardBadge(r: Resource): HTMLSpanElement {
+  const t = STRINGS[state.lang]
+  if (r.needCard === undefined)
+    return el('span', { className: 'badge card-unknown', textContent: t.cardUnknown })
+  return el('span', {
+    className: r.needCard ? 'badge card-yes' : 'badge card-no',
+    textContent: r.needCard ? t.needCard : t.noCard,
+  })
+}
+
 function row(r: Resource): HTMLTableRowElement {
   const t = STRINGS[state.lang]
   const typeBadge = el('span', {
     className: `badge type-${r.freeType}`,
     textContent: t.freeType[r.freeType],
   })
-  const card = el('span', {
-    className: r.needCard ? 'badge card-yes' : 'badge card-no',
-    textContent: r.needCard ? t.needCard : t.noCard,
-  })
+  const card = cardBadge(r)
   const verified = r.verified ?? t.unverified
   return el(
     'tr',

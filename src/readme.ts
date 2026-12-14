@@ -7,13 +7,19 @@ function esc(s: string): string {
   return s.replaceAll('|', '\\|').replaceAll('\n', ' ')
 }
 
+function cardText(r: Resource, lang: Lang): string {
+  const t = STRINGS[lang]
+  if (r.needCard === undefined) return t.cardUnknown
+  return r.needCard ? t.needCard : t.noCard
+}
+
 function table(list: readonly Resource[], lang: Lang): string {
   const t = STRINGS[lang]
   const head = [t.colName, t.colCategory, t.colQuota, t.colType, t.colCard, t.colAdded]
   const lines = [`| ${head.join(' | ')} |`, `| ${head.map(() => '---').join(' | ')} |`]
   for (const r of list) {
     lines.push(
-      `| [${esc(r.name)}](${r.url}) — ${esc(r.description[lang])} | ${t.category[r.category]} | ${esc(r.quota[lang])} | ${t.freeType[r.freeType]} | ${r.needCard ? t.needCard : t.noCard} | ${r.added} |`,
+      `| [${esc(r.name)}](${r.url}) — ${esc(r.description[lang])} | ${t.category[r.category]} | ${esc(r.quota[lang])} | ${t.freeType[r.freeType]} | ${cardText(r, lang)} | ${r.added} |`,
     )
   }
   return lines.join('\n')

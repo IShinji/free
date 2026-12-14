@@ -211,6 +211,11 @@ time {
   color: var(--warn);
   background: var(--warn-bg);
 }
+.card-unknown {
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
 .card-no {
   color: var(--ok);
   background: var(--ok-bg);

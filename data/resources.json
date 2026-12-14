@@ -8,10 +8,13 @@
       "en": "Static and full-stack hosting with git-push builds and per-PR preview URLs"
     },
     "freeType": "forever",
-    "quota": { "zh": "不限带宽，每月 500 次构建", "en": "Unlimited bandwidth, 500 builds/month" },
-    "needCard": false,
+    "quota": {
+      "zh": "每月 500 次构建，同时 1 个构建",
+      "en": "500 builds/month, 1 concurrent build"
+    },
     "added": "2026-12-13",
-    "tags": ["static", "cdn"]
+    "tags": ["static", "cdn"],
+    "verified": "2026-12-13"
   },
   {
     "name": "Cloudflare Workers",
@@ -22,10 +25,13 @@
       "en": "Serverless functions running at the edge"
     },
     "freeType": "forever",
-    "quota": { "zh": "每天 10 万次请求", "en": "100,000 requests/day" },
-    "needCard": false,
+    "quota": {
+      "zh": "每天 10 万次请求；每次调用 CPU 时间 10 ms",
+      "en": "100,000 requests/day; 10 ms CPU time per invocation"
+    },
     "added": "2026-12-13",
-    "tags": ["serverless", "edge"]
+    "tags": ["serverless", "edge"],
+    "verified": "2026-12-13"
   },
   {
     "name": "GitHub Pages",
@@ -37,26 +43,29 @@
     },
     "freeType": "forever",
     "quota": {
-      "zh": "站点 1 GB，带宽软限制约 100 GB/月",
-      "en": "1 GB site size, ~100 GB/month soft bandwidth limit"
+      "zh": "站点 1 GB；带宽软限制 100 GB/月；构建软限制 10 次/小时",
+      "en": "1 GB site size; 100 GB/month soft bandwidth limit; 10 builds/hour soft limit"
     },
-    "needCard": false,
     "added": "2026-12-13",
-    "tags": ["static"]
+    "tags": ["static"],
+    "verified": "2026-12-13"
   },
   {
     "name": "Vercel",
     "url": "https://vercel.com",
     "category": "hosting",
     "description": {
-      "zh": "前端与全栈框架托管，Hobby 套餐仅限非商业用途",
-      "en": "Frontend and full-stack hosting; the Hobby plan is for non-commercial use"
+      "zh": "前端与全栈框架托管",
+      "en": "Frontend and full-stack hosting"
     },
     "freeType": "forever",
-    "quota": { "zh": "Hobby 套餐免费，有用量上限", "en": "Free Hobby plan with usage limits" },
-    "needCard": false,
+    "quota": {
+      "zh": "Hobby 套餐每月：100 GB 数据传输、100 万次函数调用、100 万次 CDN 请求",
+      "en": "Hobby plan per month: 100 GB data transfer, 1M function invocations, 1M CDN requests"
+    },
     "added": "2026-12-13",
-    "tags": ["nextjs", "serverless"]
+    "tags": ["nextjs", "serverless"],
+    "verified": "2026-12-13"
   },
   {
     "name": "Supabase",
@@ -68,12 +77,12 @@
     },
     "freeType": "forever",
     "quota": {
-      "zh": "500 MB 数据库，免费项目数量有限",
-      "en": "500 MB database, limited number of free projects"
+      "zh": "每个项目 500 MB 数据库、1 GB 文件存储、5 万月活用户；最多 2 个活跃项目；闲置 1 周会被暂停",
+      "en": "Per project: 500 MB database, 1 GB file storage, 50,000 MAU; up to 2 active projects; paused after 1 week of inactivity"
     },
-    "needCard": false,
     "added": "2026-12-13",
-    "tags": ["postgres", "baas"]
+    "tags": ["postgres", "baas"],
+    "verified": "2026-12-13"
   },
   {
     "name": "Neon",
@@ -85,12 +94,13 @@
     },
     "freeType": "forever",
     "quota": {
-      "zh": "免费套餐含少量存储与计算时长",
-      "en": "Free tier with small storage and compute-hour allowances"
+      "zh": "每项目 1 GB 存储（账号合计 20 GB）、每月 100 CU-hours；最多 100 个项目",
+      "en": "1 GB storage per project (20 GB per account), 100 CU-hours/month per project; up to 100 projects"
     },
     "needCard": false,
     "added": "2026-12-13",
-    "tags": ["postgres", "serverless"]
+    "tags": ["postgres", "serverless"],
+    "verified": "2026-12-13"
   },
   {
     "name": "Sentry",
@@ -102,11 +112,11 @@
     },
     "freeType": "forever",
     "quota": {
-      "zh": "开发者套餐每月约 5,000 个错误事件",
-      "en": "Developer plan: ~5,000 error events/month"
+      "zh": "每月 5,000 个错误事件、500 万 spans、50 次会话回放；仅 1 个用户",
+      "en": "Per month: 5,000 errors, 5M spans, 50 session replays; 1 user only"
     },
-    "needCard": false,
     "added": "2026-12-13",
-    "tags": ["errors", "apm"]
+    "tags": ["errors", "apm"],
+    "verified": "2026-12-13"
   }
 ]

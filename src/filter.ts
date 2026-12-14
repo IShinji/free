@@ -17,7 +17,7 @@ function haystack(r: Resource): string {
 function matches(r: Resource, f: Filters, words: string[]): boolean {
   if (f.category !== 'all' && r.category !== f.category) return false
   if (f.freeType !== 'all' && r.freeType !== f.freeType) return false
-  if (f.noCardOnly && r.needCard) return false
+  if (f.noCardOnly && r.needCard !== false) return false
   const text = haystack(r)
   return words.every((w) => text.includes(w))
 }
